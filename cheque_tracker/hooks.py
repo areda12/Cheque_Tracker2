@@ -1,9 +1,9 @@
-app_name        = "cheque_tracker"
-app_title       = "Cheque Tracker"
-app_publisher   = "Ahmed Abbas"
+app_name = "cheque_tracker"
+app_title = "Cheque Tracker"
+app_publisher = "Ahmed Abbas"
 app_description = "Cheque Tracking System for ERPNext"
-app_email       = "ahmed@example.com"
-app_license     = "MIT"
+app_email = "ahmed@example.com"
+app_license = "MIT"
 
 # ------------------------------------------------------------------
 # Assets bundled by `bench build`
